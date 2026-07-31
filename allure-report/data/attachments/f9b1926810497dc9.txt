@@ -1,0 +1,2 @@
+Using username: Test_Candidate1@gmail.com and password: Texila@123 for login validation.
+Login successful, redirected to dashboard.

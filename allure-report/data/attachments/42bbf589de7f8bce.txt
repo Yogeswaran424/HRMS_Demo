@@ -1,0 +1,213 @@
+Using username: Test_Candidate1@gmail.com and password: Texila@123 for login validation.
+Heading label is visible.
+Title label is visible.
+Username input is visible.
+Password input is visible.
+Login button is visible.
+Remember me checkbox is visible.
+Forgot password link is visible.
+Login successful, redirected to dashboard.
+Candidate Name: Candidate Name
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									TESTERQAWEQASWER 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }
+Candidate Code: Code
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									2026|CND|017 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }
+Candidate Status: Candidate Status
+                                            
+
+                                                                
+                                  
+
+                 
+                                    
+    .modal-body .dropdown-menu.show
+     {
+        display: grid !important;
+    }
+
+
+    
+        
+                    
+                
+
+
+
+                    
+                                                
+                                                                    Inteview Scheduled
+Candidate Owner: Candidate Owner
+                                            
+
+                                                                
+                                  
+
+                 
+                                    
+    .modal-body .dropdown-menu.show
+     {
+        display: grid !important;
+    }
+
+
+    
+        
+                    
+                
+
+
+
+                    
+                                                
+                                                                    Surendar_Testing
+Candidate Mobile 1: Mobile 1
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									36985201654687 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }
+Candidate Mobile 2: Mobile 2
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									8745126978984 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }
+Candidate Email: Email
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									test@testing.com 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }
+Candidate Secondary Email: Secondary Email
+                                            
+
+                                                                                                
+                                    
+    
+    
+   
+    
+
+    
+
+                
+            
+			
+				
+									tester@testerweing.com 
+				
+							
+			
+
+        
+    
+
+
+    [x-cloak] { display: none !important; }

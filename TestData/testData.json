@@ -1,0 +1,39 @@
+[
+    {
+        "description": "HRMS Demo Application test",
+        "data": {
+            "username": "Test_Candidate1@gmail.com",
+            "password": "Texila@123"
+        },
+        "addcandidate": {
+            "candidateName": "TESTERQAWEQAS",
+            "candidateSourceOptionId": "#bs-select-1-5",
+            "referralEmployeeOptionId": "#bs-select-2-4",
+            "mobile1": "36985201654687",
+            "mobile2": "8745126978984",
+            "experienceYears": "10",
+            "experienceMonths": "5",
+            "email": "test@testing.com",
+            "secondaryEmail": "tester@testerweing.com",
+            "prospectOptionId": "#bs-select-3-8",
+            "currentJobTitle": "QA",
+            "currentOrganization": "TESTORG",
+            "noticePeriod": "50",
+            "relevantExperience": "10",
+            "currentCTC": "100000",
+            "expectedCTC": "1500000"
+        },
+        "editcandidate": {
+            "candidateName": "TESTERQAWEQASWERughhsdgjhsdfj",
+            "candidateSourceComboName": "LinkedIn",
+            "candidateSourceOptionId": "#bs-select-1-7",
+            "referralEmployeeOptionId": "#bs-select-2-4",
+            "mobile1": "36985201654687",
+            "mobile2": "8745126978984",
+            "experienceYears": "10",
+            "experienceMonths": "5",
+            "email": "test@testinggg.com",
+            "secondaryEmail": "tester@testerweingffff.com"
+        }
+    }
+]

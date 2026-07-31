@@ -1,0 +1,9 @@
+Validating invalid login scenarios...
+Using username: Test_Candidate1@gmail.com and password: Texila@123 for login validation.
+Heading label is visible.
+Title label is visible.
+Username input is visible.
+Password input is visible.
+Login button is visible.
+Remember me checkbox is visible.
+Forgot password link is visible.
