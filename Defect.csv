@@ -1,0 +1,5 @@
+Issue ID,Issue Type,Summary,Priority,Severity
+BUG-001,Bug,Add Candidate form - candidate name is allowing special characters and numerical values ,High,High
+BUG-002,Bug,Remember me option is not working properlly ,High,High
+BUG-003,Bug,"In Candidate pages , Year Label text is completely mentioend in small letters we are expecting the First letter as Capital letter ",Medium,Medium
+BUG-004,Bug,View Candidate Selection is allowing the user to edit the candidate details - it should not allow it to do it,Medium,Medium
